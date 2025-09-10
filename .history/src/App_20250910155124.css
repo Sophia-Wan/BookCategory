@@ -1,0 +1,9 @@
+.bookdetails {
+    border: 1px solid black;
+    margin: 50px;
+}
+
+.listings {
+    width: 30%;
+    height: 30%;
+}

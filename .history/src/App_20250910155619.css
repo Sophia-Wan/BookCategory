@@ -1,0 +1,15 @@
+.bookdetails {
+    border: 1px solid black;
+    display: inline-block;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.listings {
+    width: 10%;
+    height: auto;
+}
+.details {
+    text-align: center;
+    background-color: lightpink;
+}

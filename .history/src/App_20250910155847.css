@@ -1,0 +1,12 @@
+.bookdetails {
+    border: 1px solid black;
+    display: inline-block;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.details {
+    text-align: center;
+    background-color: rgb(249, 217, 222);
+    margin-bottom: 50px;
+}

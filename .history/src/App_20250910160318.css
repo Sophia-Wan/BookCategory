@@ -1,0 +1,22 @@
+.bookdetails {
+    border: 1px solid black;
+    display: inline-block;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+}
+
+.details {
+    text-align: center;
+    background-color: rgb(249, 217, 222);
+    margin-bottom: 30px;
+}
+h4 {
+    margin-top: -5px;
+}
+.link {
+    text-align: center;
+    margin-top: -30px;
+    background-color: rgb(200, 233, 237);
+    margin-bottom: 10px;
+}
