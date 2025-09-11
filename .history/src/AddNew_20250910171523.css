@@ -1,0 +1,12 @@
+.new {
+    border: 3px solid rgb(220, 202, 219);
+    border-radius: 15px;
+    padding: 100px;
+    text-align: center;
+    color: rgb(220, 202, 219);
+}
+.new:hover {
+    background-color: rgb(220, 202, 219);
+    cursor: pointer;
+    color: white;
+}

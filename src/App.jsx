@@ -3,10 +3,10 @@ import "./App.css";
 
 function App(details) {
     return (
-        <div className='App'>
+        <div className='container'>
             <div className='bookdetails'>
                 <div className='listings'>
-                    <img src='' />
+                    <img src={details.img} />
                 </div>
                 <div className='details'>
                     <h4>{details.title}</h4>
@@ -14,7 +14,7 @@ function App(details) {
                 </div>
                 <div className='link'>
                     <a
-                        href='https://www.indigo.ca/en-ca/the-apothecary-diaries-08-manga/9781646091348.html'
+                        href={details.link}
                         target='_blank'>
                         Learn More!
                     </a>
