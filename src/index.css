@@ -20,10 +20,10 @@
     background-color: rgb(220, 202, 219);
     padding: 30px;
     margin-top: auto;
-    bottom: 0;
 }
 
 .bookList {
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
