@@ -4,6 +4,9 @@
     padding: 100px;
     text-align: center;
     color: rgb(220, 202, 219);
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
 }
 .new:hover {
     background-color: rgb(220, 202, 219);
@@ -12,5 +15,4 @@
 }
 .words {
     font-size: 30px;
-    margin-bottom: 10px;
 }
